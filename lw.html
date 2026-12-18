@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f25">
+<title>For You, Always My Moon✦</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--bg:#160f25;--pink:#f4a6c1;--rose:#d978a0;--cream:#fff4f7;--muted:#cbb6c9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 15% 15%,#713c6b55,transparent 42%),radial-gradient(ellipse at 85% 65%,#8b3d6950,transparent 42%),linear-gradient(150deg,#160f25,#21132c 55%,#120d20);z-index:-2}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#ffe8f1;opacity:.5;animation:twinkle 3s infinite alternate}@keyframes twinkle{to{opacity:1;transform:scale(1.8)}}
+main{width:min(880px,90%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:65px 12px;position:relative}
+.kicker{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1,h2,.serif{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(3.4rem,10vw,7rem);line-height:.98;margin:24px 0;color:#fff0f5}h1 em{color:var(--pink);font-weight:500}
+.hero p{max-width:540px;margin:0 auto 32px;color:var(--muted);line-height:1.9;font-size:1.02rem}
+button{border:1px solid #f4a6c177;background:linear-gradient(135deg,#e78bad,#a94e7a);color:white;border-radius:999px;padding:14px 25px;font:600 .9rem 'DM Sans';cursor:pointer;box-shadow:0 8px 30px #e78bad35;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 35px #e78bad55}button:focus-visible{outline:2px solid white;outline-offset:4px}
+.scroll{position:absolute;bottom:26px;color:#b99bad;font-size:.75rem;letter-spacing:.15em}
+.orbit{width:90px;height:90px;margin:0 auto 28px;border:1px solid #f4a6c155;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 55px #e78bad25}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #f4a6c144;border-radius:50%;inset:-11px;transform:rotate(30deg) scaleX(1.6)}.orbit:after{transform:rotate(-30deg) scaleX(1.6)}.orbit span{font-size:2rem;color:var(--pink);animation:pulse 2s infinite}@keyframes pulse{50%{transform:scale(1.18)}}
+section{padding:90px 0;text-align:center}.label{font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--pink);font-weight:700}h2{font-size:clamp(2.2rem,6vw,4rem);margin:14px 0 16px}.intro{max-width:600px;margin:auto;color:var(--muted);line-height:1.85}
+.envelope-wrap{margin:38px auto 0;max-width:600px}.envelope{border:1px solid #f4a6c14a;background:linear-gradient(145deg,#ffffff0d,#ffffff04);border-radius:24px;padding:30px;box-shadow:0 20px 70px #0003;backdrop-filter:blur(10px)}
+.envelope-icon{font-size:3rem;margin-bottom:12px}.letter{display:none;text-align:left;padding:28px 25px;margin-top:20px;border-radius:18px;background:#fff7fa;color:#57374a;line-height:1.9;font-family:'Playfair Display',serif;font-size:1.13rem;white-space:pre-line;animation:appear .7s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:38px}.tile{border:1px solid #f4a6c133;background:linear-gradient(145deg,#ffffff10,#ffffff04);padding:27px 17px;border-radius:20px;min-height:170px;display:flex;flex-direction:column;justify-content:center;gap:13px;transition:.25s}.tile:hover{transform:translateY(-5px);background:#ffffff15}.tile .emoji{font-size:2rem}.tile p{margin:0;color:#e3cbd8;line-height:1.6;font-size:.92rem}
+.promise{max-width:650px;margin:35px auto 0;padding:35px;border:1px solid #f4a6c14a;border-radius:24px;background:linear-gradient(140deg,#e78bad18,#ffffff06);position:relative}.promise:before{content:"“";position:absolute;top:-30px;left:22px;font:6rem 'Playfair Display';color:#f4a6c155}.promise p{font:italic 1.35rem/1.8 'Playfair Display';color:#ffeaf1;margin:0}
+.question{max-width:590px;margin:35px auto 0;padding:30px;border-radius:24px;border:1px solid #f4a6c144;background:#ffffff0a}.question p{color:#f4dce7;line-height:1.8}.answers{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}.answer{background:transparent;border:1px solid #f4a6c177;box-shadow:none}.answer:hover{background:#e78bad22}.reply{min-height:35px;color:var(--pink);margin-top:18px;font-family:'Playfair Display';font-size:1.3rem}
+.final{padding-bottom:110px}.finalbox{padding:55px 25px;border-radius:28px;border:1px solid #f4a6c155;background:radial-gradient(circle at 50% 0,#e78bad30,transparent 65%),#ffffff08}.finalbox h2{font-size:clamp(2.5rem,7vw,4.5rem)}.finalbox p{color:var(--muted);line-height:1.8;max-width:500px;margin:0 auto 25px}
+footer{text-align:center;padding:25px;color:#92758b;font-size:.75rem;letter-spacing:.08em}
+.float{position:fixed;bottom:-30px;z-index:9;pointer-events:none;animation:rise 6s linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.tile{min-height:125px}.hero{min-height:94svh}section{padding:70px 0}.envelope{padding:20px}.letter{padding:22px 18px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+<header class="hero">
+ <div>
+  <div class="orbit"><span>♡</span></div>
+  <div class="kicker">a little universe, made for one person My moon Dear Manika</div>
+  <h1>For you,<br><em id="heroName">my favourite</em>.</h1>
+  <p>Out of all the pages on the internet, I wanted to make one that belongs just to you. No special occasion. Just because you are special.</p>
+  <button onclick="document.querySelector('#letterSection').scrollIntoView({behavior:'smooth'})">There's a little note for you ✦</button>
+ </div>
+ <div class="scroll">A LITTLE SURPRISE AWAITS ↓</div>
+</header>
+
+<section id="letterSection">
+ <div class="label">01 · a letter, from me</div>
+ <h2>Read this when you have a moment</h2>
+ <p class="intro">I could send you a text, but I wanted to make you something you could open and smile at.</p>
+ <div class="envelope-wrap">
+  <div class="envelope">
+   <div class="envelope-icon">💌</div>
+   <p style="color:#d9bfd0;margin:0 0 20px">A little letter with your name on it.</p>
+   <button id="openLetter" onclick="toggleLetter()">Open my letter</button>
+   <div class="letter" id="letter"></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="label">02 · things worth reminding you</div>
+ <h2>What makes you, you</h2>
+ <p class="intro">Some things don't need a photograph to be beautiful. Some are felt, remembered, and carried in the heart.</p>
+ <div class="grid">
+  <div class="tile"><div class="emoji">🌙</div><p>The way you make ordinary moments feel a little magical.</p></div>
+  <div class="tile"><div class="emoji">🌷</div><p>Your own kind of beauty — not something you have to try for.</p></div>
+  <div class="tile"><div class="emoji">✨</div><p>The little things about you that make you impossible to replace.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="label">03 · a promise</div>
+ <h2>You deserve the soft things</h2>
+ <div class="promise"><p>You deserve patience when days are difficult, laughter on ordinary afternoons, honesty in every conversation, and care that never makes you question your worth.</p></div>
+</section>
+
+<section>
+ <div class="label">04 · one important question</div>
+ <h2>Can I borrow a smile?</h2>
+ <div class="question">
+  <p>Just for a second. That's all this little website is asking. 😊</p>
+  <div class="answers">
+   <button class="answer" onclick="answer('yes')">Of course 💗</button>
+   <button class="answer" onclick="answer('shy')">Maybe… 🙈</button>
+  </div>
+  <div class="reply" id="reply"></div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="finalbox">
+  <div style="font-size:2.4rem;margin-bottom:15px">♡</div>
+  <div class="label">05 · before you go</div>
+  <h2>Just remember this.</h2>
+  <p>You are appreciated. You are important. And I hope life gives you a thousand reasons to smile — today and every day.</p>
+  <button onclick="finalSurprise()">Tap for one last hug ✨</button>
+  <div id="finalMessage" class="reply" style="font-size:1.5rem;line-height:1.5"></div>
+ </div>
+</section>
+<footer>made with a little code & a lot of heart · ♡</footer>
+</main>
+<script>
+// PERSONALIZE THESE VALUES:
+const herName = "beautiful";
+const yourName = "someone who cares about you";
+const personalLine = "I'm really glad you're in my life.";
+
+document.getElementById("heroName").textContent = herName;
+document.getElementById("letter").textContent =
+`Dear ${herName},
+
+I don't know if I say it enough, but I hope you know how special you are to me.
+
+I love the little things that make you who you are — your smile, your way of talking, your silly moments, and all the tiny details you might not even notice about yourself.
+
+You don't have to be having your best day or looking your best to deserve kindness. You deserve to feel valued, respected, and cared for exactly as you are.
+
+${personalLine}
+
+Keep being your wonderful self. The world is better with you in it.
+
+With warmth,
+${yourName} ♡`;
+
+function toggleLetter(){
+ const letter=document.getElementById("letter");
+ const btn=document.getElementById("openLetter");
+ const opened=letter.style.display==="block";
+ letter.style.display=opened?"none":"block";
+ btn.textContent=opened?"Open my letter":"Close my letter";
+ if(!opened) hearts(12);
+}
+function answer(which){
+ document.getElementById("reply").textContent=which==="yes"?"Mission accomplished. That smile is my favourite. 💗":"That's okay, I'll keep trying to make you smile. 🙈";
+ hearts(14);
+}
+function finalSurprise(){
+ document.getElementById("finalMessage").textContent="Sending you the biggest virtual hug. Hold it for as long as you need. 🫂💗";
+ hearts(32);
+}
+function hearts(n){
+ const chars=["♡","✦","♥","💗","✨"];
+ for(let i=0;i<n;i++){
+  const s=document.createElement("span");s.className="float";
+  s.textContent=chars[Math.floor(Math.random()*chars.length)];
+  s.style.left=Math.random()*100+"vw";s.style.fontSize=(15+Math.random()*22)+"px";
+  s.style.color=["#f4a6c1","#ffe6ef","#d978a0"][Math.floor(Math.random()*3)];
+  s.style.animationDuration=(4+Math.random()*3)+"s";document.body.appendChild(s);
+  setTimeout(()=>s.remove(),7500);
+ }
+}
+const stars=document.getElementById("stars");
+for(let i=0;i<95;i++){const s=document.createElement("i");s.className="star";s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.animationDelay=Math.random()*4+"s";s.style.opacity=.2+Math.random()*.6;stars.appendChild(s)}
+setInterval(()=>{if(Math.random()>.55)hearts(1)},3000);
+</script>
+</body></html>
